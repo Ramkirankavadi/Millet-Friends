@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Millet Friends — All Products | 9 Millet Grains, Flours, Suji &amp; Snacks</title>
+  <meta name="description" content="Shop all Millet Friends products: all 9 heritage millet grains (20 kg min order), yellow jowar grains, millet suji, ragi, jowar &amp; bajra flours, millet muruku, and ragi laddu with seasonal pricing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Seasonal Announcement Strip -->
+  <div class="mf-announcement">
+    <div class="mf-container mf-announcement-inner">
+      <span>🌾 <strong>Whole Millet Grains:</strong> Minimum Order 20 kg</span>
+      <span class="mf-announcement-dot">•</span>
+      <span class="mf-season-pill" id="mfSeasonBadge">Current Harvest Season (Prices Updated Seasonally)</span>
+      <span class="mf-announcement-dot">•</span>
+      <span>100% Natural, Unpolished &amp; Freshly Milled</span>
+    </div>
+  </div>
+
+  <!-- Sticky Storefront Header -->
+  <header class="mf-header">
+    <div class="mf-container mf-header-inner">
+      <a href="#top" class="mf-brand">
+        <div class="mf-brand-mark">
+          <img id="mfLogoImg" src="images/millet-friends-logo.jpg" alt="Millet Friends Logo" />
+        </div>
+        <div class="mf-brand-text">
+          <span class="mf-brand-name">Millet Friends</span>
+          <span class="mf-brand-tag">Pure Heritage Millets</span>
+        </div>
+      </a>
+
+      <nav class="mf-nav" aria-label="Primary Navigation">
+        <a href="#all-products" onclick="document.querySelector('[data-cat=all]').click()">All Products</a>
+        <a href="#all-products" onclick="document.querySelector('[data-cat=grains]').click()">9 Millet Grains</a>
+        <a href="#all-products" onclick="document.querySelector('[data-cat=flours]').click()">Suji &amp; Flours</a>
+        <a href="#all-products" onclick="document.querySelector('[data-cat=snacks]').click()">Muruku &amp; Laddu</a>
+        <a href="#about-us">About Us</a>
+        <a href="#social-feed">Social Posts</a>
+        <a href="#contact-us">Contact</a>
+      </nav>
+
+      <div class="mf-header-actions">
+        <div class="mf-search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input type="search" id="mfSearchInput" class="mf-search-input" placeholder="Search ragi, jowar, laddu..." aria-label="Search millet products" />
+        </div>
+
+        <button type="button" class="mf-icon-btn mf-cart-btn" onclick="toggleCart(true)" aria-label="Open order list">
+          🛒 Order List <span class="mf-cart-badge" id="mfCartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Hero Banner -->
+  <section class="mf-hero" id="top">
+    <div class="mf-container">
+      <div class="mf-hero-card">
+        <div class="mf-hero-content">
+          <span class="mf-hero-eyebrow">🌿 Farm-Direct · Harvest-Fresh · Seasonal Pricing</span>
+          <h1 class="mf-hero-title">All 9 Heritage Millets, Freshly Milled Flours &amp; Crisp Snacks</h1>
+          <p class="mf-hero-sub">
+            From unpolished whole millet grains &amp; heirloom yellow jowar (minimum 20 kg bulk order) to fresh millet suji, finely milled flours, crunchy millet muruku, and jaggery-sweetened ragi laddu.
+          </p>
+          <div class="mf-hero-ctas">
+            <a href="#all-products" id="mfHeroShopBtn" class="mf-btn mf-btn-primary">Shop All 17 Products ↓</a>
+            <a href="#millet-guide" class="mf-btn mf-btn-ghost">9 Millet Grains Guide</a>
+          </div>
+        </div>
+        <div class="mf-hero-media">
+          <img id="mfHeroImg" src="images/hero-millet-friends.jpg" alt="Millet Friends assorted whole Indian millet grains in terracotta and brass bowls" />
+          <div class="mf-hero-caption">9 Heritage Millet Grains · Minimum 20 kg Order for Grains</div>
+        </div>
+      </div>
+
+      <!-- Trust Strip -->
+      <div class="mf-trust-grid">
+        <div class="mf-trust-item">
+          <div class="mf-trust-icon">🌾</div>
+          <div>
+            <p class="mf-trust-title">All 9 Millet Grains + Yellow Jowar</p>
+            <p class="mf-trust-desc">Unpolished farm-grade whole grains</p>
+          </div>
+        </div>
+        <div class="mf-trust-item">
+          <div class="mf-trust-icon">⚖️</div>
+          <div>
+            <p class="mf-trust-title">20 kg Min. Order (Grains)</p>
+            <p class="mf-trust-desc">Wholesale sacks &amp; bulk kitchen supply</p>
+          </div>
+        </div>
+        <div class="mf-trust-item">
+          <div class="mf-trust-icon">📅</div>
+          <div>
+            <p class="mf-trust-title">Fresh Seasonal Harvest Rates</p>
+            <p class="mf-trust-desc">Pricing updated every harvest season</p>
+          </div>
+        </div>
+        <div class="mf-trust-item">
+          <div class="mf-trust-icon">🍪</div>
+          <div>
+            <p class="mf-trust-title">Fresh Flours, Suji &amp; Snacks</p>
+            <p class="mf-trust-desc">Millet Suji, Muruku &amp; Ragi Laddu</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- All Products Collection Section (Collections/All Storefront Grid) -->
+  <section class="mf-collection-section" id="all-products">
+    <div class="mf-container">
+      <div class="mf-collection-header">
+        <div>
+          <p class="mf-section-kicker">Millet Friends Catalog</p>
+          <h2 class="mf-section-title">All Products Collection</h2>
+        </div>
+        <div class="mf-category-tabs" id="mfCategoryTabs" role="tablist" aria-label="Product Categories">
+          <button type="button" class="mf-cat-pill active" data-cat="all">All Products (17)</button>
+          <button type="button" class="mf-cat-pill" data-cat="grains">Millet Grains — 20kg Min (10)</button>
+          <button type="button" class="mf-cat-pill" data-cat="flours">Millet Suji &amp; Flours (5)</button>
+          <button type="button" class="mf-cat-pill" data-cat="snacks">Muruku &amp; Ragi Laddu (2)</button>
+        </div>
+      </div>
+
+      <!-- Collection Toolbar -->
+      <div class="mf-toolbar">
+        <div class="mf-toolbar-left">
+          <button type="button" class="mf-filter-toggle-btn" onclick="toggleMobileFilters(true)">☰ Filters</button>
+          <span class="mf-result-count" id="mfResultCount">Showing 17 of 17 products</span>
+        </div>
+        <div class="mf-toolbar-right">
+          <label for="mfSortSelect" style="font-size:13px;font-weight:600;color:var(--mf-muted);">Sort by:</label>
+          <select id="mfSortSelect" class="mf-select">
+            <option value="featured">Featured</option>
+            <option value="az">Alphabetical: A–Z</option>
+            <option value="za">Alphabetical: Z–A</option>
+            <option value="moq-desc">Min. Order: 20 kg First</option>
+            <option value="price-asc">Seasonal Price: Low to High</option>
+            <option value="price-desc">Seasonal Price: High to Low</option>
+          </select>
+
+          <div class="mf-view-btns" aria-label="Grid layout switcher">
+            <button type="button" class="mf-view-btn active" data-view="grid-3" title="3-column grid">3 Col</button>
+            <button type="button" class="mf-view-btn" data-view="grid-4" title="4-column grid">4 Col</button>
+            <button type="button" class="mf-view-btn" data-view="list" title="List view">List</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar + Product Grid -->
+      <div class="mf-store-layout">
+        <aside class="mf-sidebar" id="mfSidebar" aria-label="Filter Products">
+          <div class="mf-sidebar-head">
+            <h3 class="mf-sidebar-title">Filter Products</h3>
+            <button type="button" class="mf-clear-btn" onclick="resetAllFilters()">Clear All</button>
+          </div>
+
+          <div class="mf-filter-group">
+            <h4 class="mf-filter-heading">Category</h4>
+            <div class="mf-check-list" id="mfSidebarCatList"></div>
+          </div>
+
+          <div class="mf-filter-group">
+            <h4 class="mf-filter-heading">Order Quantity Type</h4>
+            <div class="mf-check-list" id="mfSidebarMoqList"></div>
+          </div>
+
+          <div class="mf-filter-group">
+            <h4 class="mf-filter-heading">Craft &amp; Nutrition</h4>
+            <div class="mf-check-list" id="mfSidebarTagList"></div>
+          </div>
+
+          <div class="mf-filter-group">
+            <h4 class="mf-filter-heading">Seasonal Price Range (₹ / kg)</h4>
+            <div class="mf-price-inputs">
+              <input type="number" id="mfMinPrice" placeholder="Min ₹" min="0" />
+              <input type="number" id="mfMaxPrice" placeholder="Max ₹" min="0" />
+            </div>
+            <button type="button" id="mfApplyPriceBtn" class="mf-apply-price-btn">Apply Price Filter</button>
+          </div>
+
+          <div class="mf-moq-note-box">
+            <strong>Grain MOQ Policy:</strong> All whole millet grains (including Yellow Jowar) carry a <strong>20 kg minimum order</strong>. Harvest rates are updated each season — add items to your Order List for an instant quote.
+          </div>
+        </aside>
+
+        <!-- Product Grid -->
+        <div class="mf-product-grid" id="mfProductGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- All 9 Millet Grains + Yellow Jowar Quick Reference Guide -->
+  <section class="mf-guide-section" id="millet-guide">
+    <div class="mf-container">
+      <p class="mf-section-kicker">Know Your Grains</p>
+      <h2 class="mf-section-title">All 9 Millet Grains + Heirloom Yellow Jowar Guide</h2>
+      <p style="max-width:720px;color:var(--mf-muted);margin:8px 0 0;">
+        Every whole grain supplied by Millet Friends is cleaned, graded, and unpolished — available in <strong>20 kg minimum bulk sacks</strong> with fresh harvest-season pricing.
+      </p>
+
+      <div class="mf-guide-table-wrap">
+        <table class="mf-guide-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Millet Grain</th>
+              <th>Indian Regional Names</th>
+              <th>Key Nutrition Highlight</th>
+              <th>Best Kitchen Uses</th>
+              <th>Min. Order</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td><strong>Foxtail Millet</strong></td><td>Kangni · Korralu · Thinai · Navane</td><td>High dietary fiber, iron &amp; B12</td><td>Millet rice, upma, dosa, khichdi</td><td>20 kg</td></tr>
+            <tr><td>2</td><td><strong>Little Millet</strong></td><td>Kutki · Samalu · Samai · Same</td><td>Rich in antioxidants, zinc &amp; magnesium</td><td>Pulav, pongal, curd rice, payasam</td><td>20 kg</td></tr>
+            <tr><td>3</td><td><strong>Kodo Millet</strong></td><td>Kodra · Arikelu · Varagu · Harka</td><td>Polyphenols &amp; low glycemic fiber</td><td>Biryani, lemon rice, bisibelebath</td><td>20 kg</td></tr>
+            <tr><td>4</td><td><strong>Barnyard Millet</strong></td><td>Sanwa · Udalu · Kuthiraivali</td><td>Low-carb density, iron &amp; phosphorus</td><td>Fasting khichdi, kheer, idli</td><td>20 kg</td></tr>
+            <tr><td>5</td><td><strong>Browntop Millet</strong></td><td>Chhoti Kangni · Andu Korralu</td><td>Highest natural fiber among millets</td><td>Steamed millet rice, kanji, dosa</td><td>20 kg</td></tr>
+            <tr><td>6</td><td><strong>Pearl Millet (Bajra)</strong></td><td>Bajra · Sajjalu · Kambu · Sajje</td><td>Iron, zinc &amp; slow-release energy</td><td>Bajra flour milling, rotis, khichda</td><td>20 kg</td></tr>
+            <tr><td>7</td><td><strong>Finger Millet (Ragi)</strong></td><td>Ragi · Nachni · Ragulu · Kezhvaragu</td><td>Natural plant calcium &amp; amino acids</td><td>Ragi malt, mudde, laddu, flour</td><td>20 kg</td></tr>
+            <tr><td>8</td><td><strong>Proso Millet</strong></td><td>Chena · Barri · Varigalu · Panivaragu</td><td>High protein &amp; lecithin</td><td>Breakfast porridge, pilaf, baking</td><td>20 kg</td></tr>
+            <tr><td>9</td><td><strong>White Jowar (Sorghum)</strong></td><td>Safed Jowar · Jonnalu · Cholam</td><td>Alkaline, potassium &amp; protein rich</td><td>Soft jowar bhakri, popping, atta</td><td>20 kg</td></tr>
+            <tr><td>+</td><td><strong>Yellow Jowar Grains</strong></td><td>Pila Jowar · Pachha Jonnalu</td><td>Natural carotenoids &amp; sweet aroma</td><td>Heirloom yellow bhakri, cheela</td><td>20 kg</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us, Vision & Contact Details Section -->
+  <section class="mf-about-section" id="about-us">
+    <div class="mf-container">
+      <div class="mf-about-grid">
+        <div class="mf-about-card">
+          <p class="mf-section-kicker">About Millet Friends</p>
+          <h2>Born in Rajendranagar, Hyderabad — Friends from ICAR-Indian Institute of Millets Research</h2>
+          <p>
+            <strong>Millet Friends</strong> is based out of <strong>Rajendranagar, Hyderabad</strong>, started by a group of common friends from the <strong>ICAR – Indian Institute of Millets Research (ICAR-IIMR), Hyderabad</strong>.
+          </p>
+          <p>
+            Through our shared experience and common thought process around millet science, quality grading, and farmer networks, we came together with one clear initiative: to give everyday families, home kitchens, and bulk buyers <strong>easy, dependable access</strong> to authentic unpolished millet grains, heirloom Yellow Jowar, freshly milled flours, millet suji, and wholesome traditional snacks.
+          </p>
+          <div class="mf-vision-box">
+            <strong>Our Vision</strong>
+            To make nutritious, heritage Indian millets a natural part of every household table—bridging trusted millet research and farm harvests directly to customers with honest quality, transparent seasonal pricing, and effortless ordering.
+          </div>
+        </div>
+
+        <div class="mf-contact-card" id="contact-us">
+          <div>
+            <span class="mf-hero-eyebrow">Get In Touch</span>
+            <h3>Contact Millet Friends</h3>
+            <p style="margin:0;color:rgba(251,248,241,0.84);font-size:14px;">
+              Reach out for 20 kg+ bulk grain orders, seasonal harvest pricing, freshly milled flours, or snack enquiries.
+            </p>
+
+            <div class="mf-contact-list">
+              <div class="mf-contact-item">
+                <span style="font-size:18px;">📍</span>
+                <div>
+                  <strong>Location</strong>
+                  <span>Rajendranagar, Hyderabad, Telangana</span>
+                </div>
+              </div>
+              <div class="mf-contact-item">
+                <span style="font-size:18px;">📞</span>
+                <div>
+                  <strong>Phone / WhatsApp</strong>
+                  <a href="tel:+918919168915">+91 89191 68915</a>
+                </div>
+              </div>
+              <div class="mf-contact-item">
+                <span style="font-size:18px;">✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:Milletfriends@gmail.com">Milletfriends@gmail.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+            <a href="https://wa.me/918919168915" target="_blank" rel="noopener noreferrer" class="mf-btn mf-btn-primary" style="padding:11px 12px;font-size:13px;">💬 WhatsApp Us</a>
+            <a href="mailto:Milletfriends@gmail.com" class="mf-btn mf-btn-ghost" style="padding:11px 12px;font-size:13px;">✉️ Email Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Media Posts & Community Feed -->
+  <section class="mf-social-section" id="social-feed">
+    <div class="mf-container">
+      <div class="mf-social-header">
+        <div>
+          <p class="mf-section-kicker">Follow Millet Friends</p>
+          <h2 class="mf-section-title">Latest Social Media Posts &amp; Kitchen Stories</h2>
+        </div>
+        <div class="mf-social-links" id="mfSocialLinks"></div>
+      </div>
+
+      <div class="mf-social-grid" id="mfSocialGrid"></div>
+    </div>
+  </section>
+
+  <!-- Wholesale & Seasonal Pricing Section -->
+  <section class="mf-wholesale-section" id="wholesale">
+    <div class="mf-container">
+      <div class="mf-wholesale-card">
+        <div>
+          <span class="mf-hero-eyebrow">Direct Bulk &amp; Seasonal Harvest Supply</span>
+          <h2>Ordering Grains (20 kg+) or Freshly Milled Flours?</h2>
+          <p>
+            Because harvest quality and mandi rates change every season, Millet Friends shares fresh seasonal pricing on request and dispatches bulk 20 kg+ grain sacks, freshly milled flours, and snacks pan-India.
+          </p>
+          <div class="mf-wholesale-points">
+            <div>✓ Minimum 20 kg on all Whole Grains</div>
+            <div>✓ Freshly Milled Suji &amp; Flours</div>
+            <div>✓ Crispy Millet Muruku &amp; Ragi Laddu</div>
+            <div>✓ Direct WhatsApp Bulk Order Quote</div>
+          </div>
+        </div>
+        <div class="mf-wholesale-actions">
+          <button type="button" class="mf-btn mf-btn-primary" onclick="toggleCart(true)">🛒 Review Order / Request Quote</button>
+          <a href="#all-products" id="mfWholesaleShopBtn" class="mf-btn mf-btn-ghost">Browse All 17 Products</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mf-footer">
+    <div class="mf-container">
+      <div class="mf-footer-grid">
+        <div>
+          <h3>Millet Friends</h3>
+          <p style="margin:0 0 10px;line-height:1.6;">
+            Pure heritage millets, freshly milled whole-grain flours, millet suji, and handmade traditional snacks sourced directly from seasonal harvests.
+          </p>
+        </div>
+        <div>
+          <h4>Whole Grains (20 kg Min)</h4>
+          <ul>
+            <li>Foxtail, Little &amp; Kodo Millet</li>
+            <li>Barnyard &amp; Browntop Millet</li>
+            <li>Ragi, Bajra &amp; Proso Millet</li>
+            <li>White Jowar &amp; Yellow Jowar Grains</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Suji, Flours &amp; Snacks</h4>
+          <ul>
+            <li>Millet Suji (Rava)</li>
+            <li>Ragi Millet Flour &amp; Bajra Flour</li>
+            <li>Jowar Flour &amp; Yellow Jowar Flour</li>
+            <li>Millet Muruku &amp; Ragi Laddu</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Details</h4>
+          <ul>
+            <li>Rajendranagar, Hyderabad</li>
+            <li><a href="tel:+918919168915">📞 8919168915</a></li>
+            <li><a href="mailto:Milletfriends@gmail.com">✉️ Milletfriends@gmail.com</a></li>
+            <li><a href="#about-us">About Us &amp; Vision</a></li>
+            <li><a href="javascript:void(0)" onclick="toggleCart(true)">Open Order List</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mf-footer-bottom">
+        <span>© Millet Friends — Heritage Millets &amp; Natural Foods</span>
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+          <span>Whole Grains Min. Order: 20 kg · Seasonal Harvest Pricing</span>
+          <button type="button" id="mfFooterAdminBtn" class="mf-admin-footer-btn" onclick="openAdminPortal()">🔒 Admin Login</button>
+          <button type="button" id="mfFooterLogoutBtn" class="mf-admin-footer-btn" onclick="adminLogout()" style="display:none;background:rgba(217,90,34,0.22);border-color:rgba(217,90,34,0.5);">🚪 Admin Logout</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Backdrop -->
+  <div class="mf-backdrop" id="mfBackdrop"></div>
+
+  <!-- Slide-Over Order & Quote Cart Drawer -->
+  <aside class="mf-drawer" id="mfCartDrawer" aria-label="Order List Drawer">
+    <div class="mf-drawer-head">
+      <h3>Your Millet Order List</h3>
+      <button type="button" class="mf-close-x" onclick="toggleCart(false)" aria-label="Close drawer">×</button>
+    </div>
+    <div class="mf-drawer-body">
+      <div id="mfCartItems"></div>
+      <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--mf-oat);">
+        <h4 style="margin:0 0 10px;font-size:13.5px;color:var(--mf-forest);">Customer Details for Order / Quote</h4>
+        <label style="display:block;font-size:12px;font-weight:700;margin-bottom:4px;">Full Name / Business Name *</label>
+        <input type="text" id="mfCustomerName" placeholder="e.g., Ramesh Kumar / Sri Lakshmi Stores" style="width:100%;padding:9px 11px;border:1px solid var(--mf-border);border-radius:8px;margin-bottom:9px;font-size:13.5px;" />
+        <label style="display:block;font-size:12px;font-weight:700;margin-bottom:4px;">Mobile / WhatsApp Number *</label>
+        <input type="tel" id="mfCustomerPhone" placeholder="e.g., 9876543210" style="width:100%;padding:9px 11px;border:1px solid var(--mf-border);border-radius:8px;margin-bottom:9px;font-size:13.5px;" />
+        <label style="display:block;font-size:12px;font-weight:700;margin-bottom:4px;">Email Address (Optional)</label>
+        <input type="email" id="mfCustomerEmail" placeholder="e.g., customer@example.com" style="width:100%;padding:9px 11px;border:1px solid var(--mf-border);border-radius:8px;margin-bottom:9px;font-size:13.5px;" />
+        <label style="display:block;font-size:12px;font-weight:700;margin-bottom:4px;">Delivery Address / City &amp; Pincode *</label>
+        <input type="text" id="mfCustomerCity" placeholder="e.g., Rajendranagar, Hyderabad 500030" style="width:100%;padding:9px 11px;border:1px solid var(--mf-border);border-radius:8px;margin-bottom:9px;font-size:13.5px;" />
+        <label style="display:block;font-size:12px;font-weight:700;margin-bottom:4px;">Order Notes (Optional)</label>
+        <input type="text" id="mfCustomerNotes" placeholder="Preferred delivery time or milling request" style="width:100%;padding:9px 11px;border:1px solid var(--mf-border);border-radius:8px;font-size:13.5px;" />
+      </div>
+    </div>
+    <div class="mf-drawer-foot">
+      <div id="mfCartSummary"></div>
+      <button type="button" class="mf-btn mf-btn-primary" style="width:100%;padding:11px 14px;font-size:13.5px;margin-bottom:8px;" onclick="submitWebsiteOrder()">✓ Place Order &amp; Save Request</button>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+        <button type="button" class="mf-btn" style="padding:10px 10px;font-size:12.5px;background:var(--mf-forest);color:#fff;" onclick="sendWhatsAppOrder()">Send on WhatsApp</button>
+        <button type="button" class="mf-btn" style="padding:10px 10px;font-size:12.5px;background:var(--mf-white);border-color:var(--mf-border);" onclick="copyOrderSummary()">Copy Order Text</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="mf-modal" id="mfQuickViewModal" role="dialog" aria-modal="true" aria-label="Product Quick View">
+    <div class="mf-modal-card">
+      <button type="button" class="mf-close-x" onclick="closeModal('mfQuickViewModal')" style="position:absolute;top:14px;right:14px;z-index:2;" aria-label="Close quick view">×</button>
+      <div id="mfQuickViewBody"></div>
+    </div>
+  </div>
+
+  <!-- Admin-Only Passcode Modal (Only triggered via ?admin=1) -->
+  <div class="mf-modal" id="mfAdminPassModal" role="dialog" aria-modal="true" aria-label="Admin Access">
+    <div class="mf-modal-card" style="width:min(400px,100%);padding:24px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3 style="font-family:var(--mf-font-display);margin:0;color:var(--mf-forest);">Admin Access</h3>
+        <button type="button" class="mf-close-x" onclick="closeModal('mfAdminPassModal')" aria-label="Close">×</button>
+      </div>
+      <p style="margin:0 0 12px;font-size:13px;color:var(--mf-muted);">Enter your Admin Passcode to edit seasonal prices and export Blogspot configuration.</p>
+      <input type="password" id="mfAdminPassInput" placeholder="Enter admin passcode" style="width:100%;padding:10px 12px;border:1px solid var(--mf-border);border-radius:8px;margin-bottom:8px;font-size:14px;" onkeydown="if(event.key==='Enter')verifyAdminPasscode()" />
+      <div id="mfAdminPassErr" style="display:none;color:var(--mf-terracotta);font-size:12.5px;font-weight:700;margin-bottom:10px;">Incorrect passcode. Try again.</div>
+      <button type="button" class="mf-btn mf-btn-primary" style="width:100%;" onclick="verifyAdminPasscode()">Unlock Admin Editor</button>
+    </div>
+  </div>
+
+  <!-- Admin-Only Seasonal Price, Image & Social Manager Modal -->
+  <div class="mf-modal" id="mfAdminModal" role="dialog" aria-modal="true" aria-label="Admin Seasonal Price Editor">
+    <div class="mf-modal-card" style="width:min(960px,100%);padding:24px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <div>
+          <h2 style="font-family:var(--mf-font-display);margin:0;color:var(--mf-forest);">Admin Studio: Prices, Images &amp; Social Posts</h2>
+          <p style="margin:4px 0 0;font-size:13px;color:var(--mf-muted);">Edit seasonal ₹/kg rates, product/logo/hero images (URL or upload), and social media posts, then click <strong>Save &amp; Apply</strong> or <strong>Copy Blogspot Config</strong>.</p>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <button type="button" class="mf-btn" style="padding:7px 13px;font-size:12.5px;background:var(--mf-terracotta-soft);color:var(--mf-terracotta);border-color:var(--mf-terracotta);" onclick="adminLogout()">🚪 Logout</button>
+          <button type="button" class="mf-close-x" onclick="closeModal('mfAdminModal')" aria-label="Close">×</button>
+        </div>
+      </div>
+
+      <div class="mf-admin-tabs" role="tablist">
+        <button type="button" class="mf-admin-tab active" data-admin-tab="add" onclick="switchAdminTab('add')">➕ Add / Manage Products</button>
+        <button type="button" class="mf-admin-tab" data-admin-tab="products" onclick="switchAdminTab('products')">🌾 Prices &amp; Product Images</button>
+        <button type="button" class="mf-admin-tab" data-admin-tab="social" onclick="switchAdminTab('social')">📣 Social Links &amp; Posts</button>
+        <button type="button" class="mf-admin-tab" data-admin-tab="orders" onclick="switchAdminTab('orders')">📋 Customer Orders (<span id="mfAdminOrdersTabCount">0</span>)</button>
+      </div>
+
+      <!-- Tab 0: Add / Manage Custom Products -->
+      <div class="mf-admin-panel active" id="mfAdminPanelAdd">
+        <div class="mf-admin-add-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <strong id="mfNewProdFormTitle" style="font-size:14px;color:var(--mf-forest);">Add New Custom Product</strong>
+            <button type="button" id="mfCancelEditProdBtn" onclick="resetNewProductForm()" style="display:none;border:none;background:var(--mf-oat);padding:5px 10px;border-radius:6px;font-size:12px;font-weight:700;cursor:pointer;">Cancel Edit</button>
+          </div>
+          <input type="hidden" id="mfNewProdEditId" value="" />
+
+          <div class="mf-admin-form-grid">
+            <div>
+              <label>Product Name *</label>
+              <input type="text" id="mfNewProdName" placeholder="e.g., Millet Cookies / Millet Pasta" />
+            </div>
+            <div>
+              <label>Subtitle / Regional Names</label>
+              <input type="text" id="mfNewProdRegional" placeholder="e.g., Jaggery Baked · Zero Maida" />
+            </div>
+            <div>
+              <label>Category *</label>
+              <select id="mfNewProdCat" onchange="toggleCustomCatInput()">
+                <option value="grains">Whole Millet Grains (20 kg Min)</option>
+                <option value="flours">Millet Suji &amp; Flours</option>
+                <option value="snacks">Snacks &amp; Laddus</option>
+                <option value="__custom__">+ Custom Category...</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="mfCustomCatWrap" style="display:none;margin-bottom:10px;">
+            <label>Custom Category Name *</label>
+            <input type="text" id="mfNewProdCustomCat" placeholder="e.g., Millet Cookies, Noodles &amp; Pasta, Combos" />
+          </div>
+
+          <div class="mf-admin-form-grid">
+            <div>
+              <label>Badge Label</label>
+              <input type="text" id="mfNewProdBadge" placeholder="e.g., New Arrival / Min 20 kg" />
+            </div>
+            <div>
+              <label>Minimum Order (kg)</label>
+              <input type="number" step="0.05" min="0.1" id="mfNewProdMinKg" value="1" />
+            </div>
+            <div>
+              <label>Custom Seasonal Price (₹ / kg, Optional)</label>
+              <input type="number" step="1" min="0" id="mfNewProdPrice" placeholder="Leave blank for Seasonal Quote" />
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;">
+            <div>
+              <label>Pack Options (format: <code>Label:kg</code> comma-separated)</label>
+              <div style="display:flex;gap:6px;margin-bottom:5px;flex-wrap:wrap;">
+                <button type="button" onclick="applyPackPreset('grain')" style="border:1px solid var(--mf-border);background:#fff;border-radius:5px;padding:3px 7px;font-size:11px;cursor:pointer;">20/25/50kg</button>
+                <button type="button" onclick="applyPackPreset('flour')" style="border:1px solid var(--mf-border);background:#fff;border-radius:5px;padding:3px 7px;font-size:11px;cursor:pointer;">1/5/20kg</button>
+                <button type="button" onclick="applyPackPreset('snack')" style="border:1px solid var(--mf-border);background:#fff;border-radius:5px;padding:3px 7px;font-size:11px;cursor:pointer;">250g/500g/1kg</button>
+              </div>
+              <input type="text" id="mfNewProdPacks" value="1 kg Pouch:1, 5 kg Family Pack:5, 20 kg Bulk Sack:20" />
+            </div>
+            <div>
+              <label>Product Image (Filename, URL or Upload)</label>
+              <div class="mf-img-edit-cell" style="margin-top:22px;">
+                <img id="mfNewProdThumb" class="mf-admin-thumb" src="images/hero-millet-friends.jpg" alt="New product preview" />
+                <input type="text" id="mfNewProdImg" value="hero-millet-friends.jpg" placeholder="Image URL or filename" oninput="updateThumbPreview(this.value,'mfNewProdThumb')" />
+                <label class="mf-upload-label">Upload<input type="file" accept="image/*" style="display:none;" onchange="handleAdminImageUpload(this,'mfNewProdImg','mfNewProdThumb')" /></label>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;">
+            <div>
+              <label>Short Description</label>
+              <textarea rows="2" id="mfNewProdDesc" placeholder="Short appetizing product description shown on card..."></textarea>
+            </div>
+            <div>
+              <label>Nutrition &amp; Uses + Tags (comma-separated)</label>
+              <textarea rows="1" id="mfNewProdBenefits" placeholder="Health benefits &amp; cooking ideas..." style="margin-bottom:5px;"></textarea>
+              <input type="text" id="mfNewProdTags" value="Gluten-Free" placeholder="Tags: Gluten-Free, Unpolished, No Refined Sugar" />
+            </div>
+          </div>
+
+          <button type="button" id="mfSaveNewProdBtn" class="mf-btn mf-btn-primary" style="padding:9px 18px;font-size:13px;" onclick="saveCustomProductFromForm()">+ Add Product to Catalog</button>
+        </div>
+
+        <div style="border:1px solid var(--mf-border);border-radius:10px;max-height:210px;overflow-y:auto;margin-bottom:14px;">
+          <div style="padding:9px 12px;background:var(--mf-oat);font-size:12.5px;font-weight:700;color:var(--mf-forest);border-bottom:1px solid var(--mf-border);">
+            Manage All Catalog Products (<span id="mfAdminTotalProdCount">17</span>)
+          </div>
+          <div id="mfAdminManageProdList"></div>
+        </div>
+      </div>
+
+      <!-- Tab 1: Products, Seasonal Prices & Images -->
+      <div class="mf-admin-panel" id="mfAdminPanelProducts">
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px;">
+          <div>
+            <label style="display:block;font-size:12px;font-weight:700;margin-bottom:4px;">Season Label</label>
+            <input type="text" id="mfAdminSeasonInput" style="width:100%;padding:8px;border:1px solid var(--mf-border);border-radius:8px;font-size:13px;" />
+          </div>
+          <div>
+            <label style="display:block;font-size:12px;font-weight:700;margin-bottom:4px;">WhatsApp Number (Optional)</label>
+            <input type="text" id="mfAdminWaInput" placeholder="919876543210" style="width:100%;padding:8px;border:1px solid var(--mf-border);border-radius:8px;font-size:13px;" />
+          </div>
+          <div>
+            <label style="display:block;font-size:12px;font-weight:700;margin-bottom:4px;">Image Base URL</label>
+            <input type="text" id="mfAdminImgBaseInput" placeholder="images/ or https://..." style="width:100%;padding:8px;border:1px solid var(--mf-border);border-radius:8px;font-size:13px;" />
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;">
+          <div style="background:var(--mf-cream);border:1px solid var(--mf-border);border-radius:10px;padding:10px;">
+            <label style="display:block;font-size:12px;font-weight:700;margin-bottom:6px;">Brand Logo Image</label>
+            <div class="mf-img-edit-cell">
+              <img id="mfAdminLogoThumb" class="mf-admin-thumb" src="images/millet-friends-logo.jpg" alt="Logo preview" />
+              <input type="text" id="mfAdminLogoInput" style="flex:1;padding:7px;border:1px solid var(--mf-border);border-radius:6px;font-size:12.5px;" placeholder="Logo filename or URL" oninput="updateThumbPreview(this.value,'mfAdminLogoThumb')" />
+              <label class="mf-upload-label">Upload<input type="file" accept="image/*" style="display:none;" onchange="handleAdminImageUpload(this,'mfAdminLogoInput','mfAdminLogoThumb')" /></label>
+            </div>
+          </div>
+          <div style="background:var(--mf-cream);border:1px solid var(--mf-border);border-radius:10px;padding:10px;">
+            <label style="display:block;font-size:12px;font-weight:700;margin-bottom:6px;">Hero Cover Image</label>
+            <div class="mf-img-edit-cell">
+              <img id="mfAdminHeroThumb" class="mf-admin-thumb" src="images/hero-millet-friends.jpg" alt="Hero preview" />
+              <input type="text" id="mfAdminHeroInput" style="flex:1;padding:7px;border:1px solid var(--mf-border);border-radius:6px;font-size:12.5px;" placeholder="Hero filename or URL" oninput="updateThumbPreview(this.value,'mfAdminHeroThumb')" />
+              <label class="mf-upload-label">Upload<input type="file" accept="image/*" style="display:none;" onchange="handleAdminImageUpload(this,'mfAdminHeroInput','mfAdminHeroThumb')" /></label>
+            </div>
+          </div>
+        </div>
+
+        <div style="max-height:300px;overflow-y:auto;border:1px solid var(--mf-border);border-radius:10px;margin-bottom:16px;">
+          <table class="mf-admin-table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Price (₹ / kg)</th>
+                <th>Product Image (URL or Upload)</th>
+              </tr>
+            </thead>
+            <tbody id="mfAdminPriceRows"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Tab 2: Social Media Links & Posts -->
+      <div class="mf-admin-panel" id="mfAdminPanelSocial">
+        <div style="margin-bottom:14px;">
+          <h4 style="margin:0 0 8px;font-size:13.5px;color:var(--mf-forest);">Social Profile Links</h4>
+          <div id="mfAdminSocialLinkRows" style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;"></div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+          <h4 style="margin:0;font-size:13.5px;color:var(--mf-forest);">Social Media Posts</h4>
+          <button type="button" class="mf-btn" style="padding:7px 14px;font-size:12.5px;background:var(--mf-forest-soft);color:var(--mf-forest);border-color:var(--mf-forest);" onclick="addNewSocialPostRow()">+ Add New Social Post</button>
+        </div>
+        <div id="mfAdminSocialPostRows" style="max-height:310px;overflow-y:auto;padding-right:4px;margin-bottom:16px;"></div>
+      </div>
+
+      <!-- Tab 3: Customer Orders -->
+      <div class="mf-admin-panel" id="mfAdminPanelOrders">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;">
+          <input type="search" id="mfAdminOrderSearch" placeholder="Search customer name, phone, city or product..." oninput="renderAdminOrders()" style="flex:1;min-width:220px;padding:8px 11px;border:1px solid var(--mf-border);border-radius:8px;font-size:13px;" />
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="mf-btn" style="padding:7px 13px;font-size:12.5px;background:var(--mf-oat);color:var(--mf-ink);" onclick="loadAdminOrders()">↻ Refresh</button>
+            <button type="button" class="mf-btn" style="padding:7px 13px;font-size:12.5px;background:var(--mf-forest-soft);color:var(--mf-forest);border-color:var(--mf-forest);" onclick="exportOrdersCsv()">⬇ Export CSV</button>
+          </div>
+        </div>
+        <div id="mfAdminOrdersList" style="max-height:380px;overflow-y:auto;padding-right:4px;margin-bottom:16px;"></div>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:8px;border-top:1px solid var(--mf-oat);">
+        <button type="button" class="mf-btn" style="background:var(--mf-oat);color:var(--mf-ink);" onclick="resetSeasonalDefaults()">Reset to Defaults</button>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <button type="button" class="mf-btn" style="background:var(--mf-forest-soft);color:var(--mf-forest);border-color:var(--mf-forest);" onclick="copyBlogspotConfigSnippet()">Copy Blogspot Config</button>
+          <button type="button" class="mf-btn mf-btn-primary" onclick="savePriceManager()">Save &amp; Apply Changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mf-toast" id="mfToast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
