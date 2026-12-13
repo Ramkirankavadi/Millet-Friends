@@ -1837,7 +1837,7 @@ function renderCustomerAccountView() {
       <div class="mf-admin-add-box" style="margin-bottom:0;">
         <strong style="display:block;font-size:14.5px;color:var(--mf-forest);margin-bottom:10px;">Existing Customer Sign In</strong>
         <label>Mobile Number or Email *</label>
-        <input type="text" id="mfLoginId" placeholder="e.g. 6300780890" style="margin-bottom:8px;" />
+        <input type="text" id="mfLoginId" placeholder="e.g. 8919168915" style="margin-bottom:8px;" />
         <label>Account PIN / Password *</label>
         <input type="password" id="mfLoginPin" placeholder="Enter your PIN / password" style="margin-bottom:10px;" onkeydown="if(event.key==='Enter')loginCustomerAccount()" />
         <button type="button" class="mf-btn mf-btn-primary" style="width:100%;padding:9px;font-size:13px;" onclick="loginCustomerAccount()">Sign In to Account</button>
