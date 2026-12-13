@@ -42,7 +42,6 @@
         <a href="#all-products" onclick="document.querySelector('[data-cat=flours]').click()">Suji &amp; Flours</a>
         <a href="#all-products" onclick="document.querySelector('[data-cat=snacks]').click()">Muruku &amp; Laddu</a>
         <a href="#about-us">About Us</a>
-        <a href="#social-feed">Social Posts</a>
         <a href="#contact-us">Contact</a>
       </nav>
 
@@ -691,17 +690,6 @@
 
       <!-- Tab 3: Customer Orders -->
       <div class="mf-admin-panel" id="mfAdminPanelOrders">
-        <div style="background:var(--mf-gold-soft);border:1px solid #EBD399;border-radius:10px;padding:10px 12px;margin-bottom:12px;">
-          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
-            <strong style="font-size:12.5px;color:#5A3E0C;" id="mfOrderSyncStatus">☁️ Cloud Order Sync (Capture Orders From All Customer Devices)</strong>
-            <button type="button" class="mf-btn" style="padding:5px 10px;font-size:11.5px;background:#fff;border-color:#D8BE82;color:#5A3E0C;" onclick="copyGoogleSheetSyncScript()">📋 Copy Google Sheet Script</button>
-          </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <input type="url" id="mfAdminOrderSyncUrl" placeholder="Paste Google Apps Script Web App URL (https://script.google.com/macros/s/.../exec)" style="flex:1;min-width:240px;padding:7px 9px;border:1px solid #D8BE82;border-radius:7px;font-size:12px;background:#fff;" />
-            <button type="button" class="mf-btn mf-btn-primary" style="padding:7px 14px;font-size:12px;" onclick="saveOrderSyncUrl()">Save Sync URL</button>
-          </div>
-        </div>
-
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;">
           <input type="search" id="mfAdminOrderSearch" placeholder="Search customer name, phone, city or product..." oninput="renderAdminOrders()" style="flex:1;min-width:220px;padding:8px 11px;border:1px solid var(--mf-border);border-radius:8px;font-size:13px;" />
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -709,7 +697,7 @@
             <button type="button" class="mf-btn" style="padding:7px 13px;font-size:12.5px;background:var(--mf-forest-soft);color:var(--mf-forest);border-color:var(--mf-forest);" onclick="exportOrdersCsv()">⬇ Export CSV</button>
           </div>
         </div>
-        <div id="mfAdminOrdersList" style="max-height:330px;overflow-y:auto;padding-right:4px;margin-bottom:16px;"></div>
+        <div id="mfAdminOrdersList" style="max-height:380px;overflow-y:auto;padding-right:4px;margin-bottom:16px;"></div>
       </div>
 
       <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:8px;border-top:1px solid var(--mf-oat);">
